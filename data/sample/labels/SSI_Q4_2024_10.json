@@ -1,0 +1,229 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        165,
+        42
+      ],
+      "text": "Tên công ty"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        165,
+        0,
+        449,
+        42
+      ],
+      "text": "Được thành lập theo"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        449,
+        0,
+        684,
+        42
+      ],
+      "text": "Ngành hoạt động"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        684,
+        0,
+        940,
+        42
+      ],
+      "text": "Vốn điều lệ"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        940,
+        0,
+        1077,
+        42
+      ],
+      "text": "% sở hữu"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        42,
+        165,
+        236
+      ],
+      "text": "Công ty\nQuốc tế\nSSI"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        165,
+        42,
+        449,
+        236
+      ],
+      "text": "Thành lập tại Hoa Kỳ\ntheo Đăng ký Kinh\ndoanh số 090813396\n- 4724807 ngày 27\ntháng 8 năm 2009"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        449,
+        42,
+        684,
+        236
+      ],
+      "text": "Kinh doanh bất\nđộng sản"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        684,
+        42,
+        940,
+        236
+      ],
+      "text": "18.499.870,31 USD"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        940,
+        42,
+        1077,
+        236
+      ],
+      "text": "76,15%"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        236,
+        165,
+        589
+      ],
+      "text": "Công ty Cổ\nphần Công\nnghệ số\nSSI"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        165,
+        236,
+        449,
+        589
+      ],
+      "text": "Giấy chứng nhận\nĐăng ký Doanh\nnghiệp Công ty Cổ\nphần do Sở Kế hoạch\nvà Đầu tư Hà Nội\ncấp. Ban đầu, Công\nty hoạt động theo\nGiấy Chứng nhận\nĐăng ký Kinh doanh\nsố 0109944126 ngày\n25 tháng 3 năm 2022"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        449,
+        236,
+        684,
+        589
+      ],
+      "text": "Nghiên cứu khoa\nhọc và phát triển\ncông nghệ\nTư vấn quản lý,\nlập trình...."
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        684,
+        236,
+        940,
+        589
+      ],
+      "text": "200 tỷ VND"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        940,
+        236,
+        1077,
+        589
+      ],
+      "text": "68,54%"
+    }
+  ]
+}

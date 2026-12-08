@@ -1,0 +1,244 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        477,
+        48
+      ],
+      "text": "Bộ phận Kinh doanh"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        0,
+        1328,
+        48
+      ],
+      "text": "Hoạt động"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        48,
+        477,
+        104
+      ],
+      "text": "Dịch vụ tàu kỹ thuật dầu khí"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        48,
+        1328,
+        104
+      ],
+      "text": "Cung cấp dịch vụ cho thuê và cho thuê lại tàu dịch vụ dầu khí"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        104,
+        477,
+        233
+      ],
+      "text": "Dịch vụ cung ứng kho nổi chứa, xử\nlý và xuất dầu thô (FSO,FPSO)"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        104,
+        1328,
+        233
+      ],
+      "text": "Cung cấp dịch vụ quản lý, kinh doanh, vận hành khai thác các kho\nnổi chứa, xuất dầu thô (\"FSO\"), kho nổi chứa, xử lý và xuất dầu thô\n(\"FPSO\")"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        233,
+        477,
+        365
+      ],
+      "text": "Dịch vụ khảo sát địa chán, địa chất\ncông trình và khảo sát sửa chữa\nCông trình ngầm bằng thiết bị"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        233,
+        1328,
+        365
+      ],
+      "text": "Cung cấp dịch vụ quản lý, vận hành tàu khảo sát địa chấn 2D, 3D,\nkhảo sát địa chất, khảo sát sửa chữa công trình ngầm bằng thiết bị\nROV"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        365,
+        477,
+        451
+      ],
+      "text": "Dịch vụ căn cứ cảng"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        365,
+        1328,
+        451
+      ],
+      "text": "Cung cấp dịch vụ căn cứ cảng, cung cấp các dịch vụ khác có liên\nquan"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        451,
+        477,
+        545
+      ],
+      "text": "Dịch vụ cơ khí, đóng mới và xây lắp"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        451,
+        1328,
+        545
+      ],
+      "text": "Cung cấp dịch vụ gia công, lắp ráp, chế tạo các cầu kiện, thiết bị dầu\nkhí và năng lượng tái tạo"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        545,
+        477,
+        663
+      ],
+      "text": "Dịch vụ sửa chữa, bảo dưỡng, vận\nhành và xây dựng lắp đặt công\ntrình biển"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        545,
+        1328,
+        663
+      ],
+      "text": "Cung cấp dịch vụ sửa chữa, vận hành, lắp đặt và bảo dưỡng các\ncông trình khai thác dầu khí"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        663,
+        477,
+        723
+      ],
+      "text": "Dịch vụ khác"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        477,
+        663,
+        1328,
+        723
+      ],
+      "text": "Cung cấp các dịch vụ khác phục vụ cho ngành dầu khí"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        632,
+        48
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        632,
+        0,
+        895,
+        48
+      ],
+      "text": "Current period"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        0,
+        1147,
+        48
+      ],
+      "text": "Previous period"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        48,
+        632,
+        167
+      ],
+      "text": "Deferred CIT arising from non-deductible\nprovision for impairment of unlisted securities in\nthe year"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        632,
+        48,
+        895,
+        167
+      ],
+      "text": "255,728,240"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        48,
+        1147,
+        167
+      ],
+      "text": "117,601,117"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        167,
+        632,
+        291
+      ],
+      "text": "Deferred CIT relating to difference arising from\nthe increase in revaluation of financial assets at\nFVTPL and the decrease in revaluation covered\nwarrant payables"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        632,
+        167,
+        895,
+        291
+      ],
+      "text": "6,641,389,054"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        167,
+        1147,
+        291
+      ],
+      "text": "(1,063,143,348)"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        291,
+        632,
+        355
+      ],
+      "text": "Deferred tax expenses/(income)"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        632,
+        291,
+        895,
+        355
+      ],
+      "text": "6,897,117,294"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        291,
+        1147,
+        355
+      ],
+      "text": "(945,542,231)"
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        85,
+        112
+      ],
+      "text": "TT"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        0,
+        428,
+        112
+      ],
+      "text": "Tên công ty"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        0,
+        714,
+        112
+      ],
+      "text": "Tên viết tắt"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        0,
+        874,
+        112
+      ],
+      "text": "Tỷ lệ biểu\nquyết (%)\n(*)"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        0,
+        1035,
+        112
+      ],
+      "text": "Tỷ lệ lợi ích\n(%)"
+    },
+    {
+      "position": [
+        0,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        0,
+        1528,
+        112
+      ],
+      "text": "Trụ sở chính"
+    },
+    {
+      "position": [
+        0,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        0,
+        1934,
+        112
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        112,
+        85,
+        225
+      ],
+      "text": "57"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        112,
+        428,
+        225
+      ],
+      "text": "Công ty TNHH Dịch vụ\nBảo vệ Vincom"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        112,
+        714,
+        225
+      ],
+      "text": "Công ty Bảo vệ\nVincom"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        112,
+        874,
+        225
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        112,
+        1035,
+        225
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        112,
+        1528,
+        225
+      ],
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị\nVinhomes Riverside, Phường Phúc\nLợi, Thành phố hà nội, việt nam"
+    },
+    {
+      "position": [
+        1,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        112,
+        1934,
+        225
+      ],
+      "text": "Kinh doanh dịch vụ bảo vệ"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        225,
+        85,
+        329
+      ],
+      "text": "58"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        225,
+        428,
+        329
+      ],
+      "text": "Công ty TNH Dịch vụ\nVận tải Sinh thái VinBus"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        225,
+        714,
+        329
+      ],
+      "text": "Công ty VinBus"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        225,
+        874,
+        329
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        225,
+        1035,
+        329
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        2,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        225,
+        1528,
+        329
+      ],
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị\nVinhomes Riverside, Phường Phúc\nLợi, Thành phố hà nội, việt nam"
+    },
+    {
+      "position": [
+        2,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        225,
+        1934,
+        329
+      ],
+      "text": "Dịch vụ vận tài hành khách"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        329,
+        85,
+        478
+      ],
+      "text": "59"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        329,
+        428,
+        478
+      ],
+      "text": "Công ty VinFast Auto Ltd"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        329,
+        714,
+        478
+      ],
+      "text": "Công ty VinFast\nAuto"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        329,
+        874,
+        478
+      ],
+      "text": "50,67"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        329,
+        1035,
+        478
+      ],
+      "text": "50,67"
+    },
+    {
+      "position": [
+        3,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        329,
+        1528,
+        478
+      ],
+      "text": "61 Robinson Road\n#06-01\n61 Robinson\nSingapore (068893)"
+    },
+    {
+      "position": [
+        3,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        329,
+        1934,
+        478
+      ],
+      "text": "Dịch vụ tư vấn quản lý, dịch\nvụ tài chính khác"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        478,
+        85,
+        592
+      ],
+      "text": "60"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        478,
+        428,
+        592
+      ],
+      "text": "Công ty cổ phần sản\nXuất và Kinh Doanh\nVinFast"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        478,
+        714,
+        592
+      ],
+      "text": "Công ty VinFast"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        478,
+        874,
+        592
+      ],
+      "text": "99,90"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        478,
+        1035,
+        592
+      ],
+      "text": "50,62"
+    },
+    {
+      "position": [
+        4,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        478,
+        1528,
+        592
+      ],
+      "text": "Khu kinh tế Đình Vũ - Cát Hải, đảo\nCát Hải, Đặc khu Cát Hải, Thành phố\nHải Phòng, Việt Nam"
+    },
+    {
+      "position": [
+        4,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        478,
+        1934,
+        592
+      ],
+      "text": "Sản xuất xe có động cơ"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        592,
+        85,
+        705
+      ],
+      "text": "61"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        592,
+        428,
+        705
+      ],
+      "text": "Công ty Cổ phần Đầu tư\nvà Phát triển VinFast"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        592,
+        714,
+        705
+      ],
+      "text": "Công ty VinFast\nInvest"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        592,
+        874,
+        705
+      ],
+      "text": "99,90"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        592,
+        1035,
+        705
+      ],
+      "text": "50,62"
+    },
+    {
+      "position": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        592,
+        1528,
+        705
+      ],
+      "text": "Khu kinh tế Đình Vũ - Cát Hải, đảo\nCát Hải, Đặc khu Cát Hải, Thành phố\nHải Phòng, Việt Nam"
+    },
+    {
+      "position": [
+        5,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        592,
+        1934,
+        705
+      ],
+      "text": "Hỗ trợ, đầu tư doanh nghiệp\nkhởi nghiệp"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        705,
+        85,
+        846
+      ],
+      "text": "62"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        705,
+        428,
+        846
+      ],
+      "text": "Công ty VinFast\nGermany GmbH"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        705,
+        714,
+        846
+      ],
+      "text": "Công ty VinFast\nGermany"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        705,
+        874,
+        846
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        705,
+        1035,
+        846
+      ],
+      "text": "50,62"
+    },
+    {
+      "position": [
+        6,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        705,
+        1528,
+        846
+      ],
+      "text": "106 ResCowork04, Frankfurt, Alte\nOper, Bockenheimer Landstrabe\n17/19, 60325 Frankfurt am Main, Đức"
+    },
+    {
+      "position": [
+        6,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        705,
+        1934,
+        846
+      ],
+      "text": "Mua bán, xuất nhập khẩu\nthiết bị, linh kiện vật tư, phụ\ntùng ôtô xe máy và các hàng\nhóa liên quan"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        846,
+        85,
+        996
+      ],
+      "text": "63"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        846,
+        428,
+        996
+      ],
+      "text": "Công ty VinFast\nEngineering Australia\nPTY Ltd"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        846,
+        714,
+        996
+      ],
+      "text": "Công ty VinFast\nAustralia"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        846,
+        874,
+        996
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        846,
+        1035,
+        996
+      ],
+      "text": "50,62"
+    },
+    {
+      "position": [
+        7,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        846,
+        1528,
+        996
+      ],
+      "text": "65 Fennel Street, Port Melbourne,\nVictoria, Australia"
+    },
+    {
+      "position": [
+        7,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        846,
+        1934,
+        996
+      ],
+      "text": "Thiết kế ô tô & xe máy, Hợp\ntác nghiên cứu công nghệ\nNhập khẩu và phân phối\nhàng hóa"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        996,
+        85,
+        1117
+      ],
+      "text": "64"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        996,
+        428,
+        1117
+      ],
+      "text": "Công ty Cổ phần\nVingroup Investment\nViệt Nam"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        996,
+        714,
+        1117
+      ],
+      "text": "Công ty Vingroup\nInvestment Việt\nNam"
+    },
+    {
+      "position": [
+        8,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        996,
+        874,
+        1117
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        8,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        996,
+        1035,
+        1117
+      ],
+      "text": "50,94"
+    },
+    {
+      "position": [
+        8,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        996,
+        1528,
+        1117
+      ],
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị\nVinhomes Riverside, Phường Phúc\nLợi, Thành phố hà nội, việt nam"
+    },
+    {
+      "position": [
+        8,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        996,
+        1934,
+        1117
+      ],
+      "text": "Hoạt động tư vấn, đầu tư"
+    },
+    {
+      "position": [
+        9,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1117,
+        85,
+        1240
+      ],
+      "text": "65"
+    },
+    {
+      "position": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        85,
+        1117,
+        428,
+        1240
+      ],
+      "text": "Công ty TNHH Kinh\ndoanh Thương mại và\nDịch vụ VinFast"
+    },
+    {
+      "position": [
+        9,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        428,
+        1117,
+        714,
+        1240
+      ],
+      "text": "Công ty VinFast\nTrading"
+    },
+    {
+      "position": [
+        9,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        714,
+        1117,
+        874,
+        1240
+      ],
+      "text": "99,50"
+    },
+    {
+      "position": [
+        9,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        874,
+        1117,
+        1035,
+        1240
+      ],
+      "text": "50,36"
+    },
+    {
+      "position": [
+        9,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1035,
+        1117,
+        1528,
+        1240
+      ],
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị\nVinhomes Riverside, Phường Phúc\nLợi, Thành phố hà nội, việt nam"
+    },
+    {
+      "position": [
+        9,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1528,
+        1117,
+        1934,
+        1240
+      ],
+      "text": "Bản lẻ ô tô con"
+    }
+  ]
+}

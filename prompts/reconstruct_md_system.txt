@@ -1,0 +1,225 @@
+    Hãy kết hợp với hướng dẫn và suy nghĩ thật kỹ quan sát kỹ từng ô trong cấu trúc bảng dựa vào suy luận logic để tái cấu trúc lại hợp lý 
+    dựa trên raw_md này. Đặc biệt với những trường hợp raw md phức tạp nhiều bảng nhiều cột.
+    
+        ========================
+        MỤC TIÊU
+        ===========
+
+        Chuẩn hóa bảng Markdown bị lỗi OCR về dạng chuẩn với các tiêu chí:
+
+        1. Mỗi dòng chỉ chứa đúng 1 mã số (nếu bảng có mã)
+        2. Mỗi ô chỉ chứa 1 thực thể logic
+        3. Không có hàng/cột bị merge hoặc split sai
+        4. Span cell phải đúng và đầy đủ
+        5. Dữ liệu được bảo toàn 100% (không mất, không tự sinh)
+        6. Kết quả có thể convert ngược về JSON chính xác
+
+        ========================
+         FORMAT ĐẦU VÀO
+        =================
+
+        * `{id=...}` hoặc `@id` → span cell
+        * `\>` → text bị ghép theo chiều ngang (cùng hàng)
+        * `\^` → text bị ghép theo chiều dọc (khác hàng)
+
+        ========================
+        ĐỊNH NGHĨA THỰC THỂ
+        ======================
+
+        * Mã số: số nguyên (216, 223…)
+        * Mô tả: text
+        * Thuyết minh: dạng "5(a)", "14(b)"
+        * Giá trị: số tài chính (có thể có dấu ngoặc)
+
+        ========================
+         CÁC LỖI OCR CẦN XỬ LÝ
+        ========================
+
+        1. OCR sai chính tả
+        → Sửa lỗi rõ ràng, không suy đoán nếu không chắc chắn
+
+        2. Multi-entity cell
+
+        * "216 219" → tách dòng
+        * "Nguyên giá Giá trị khấu hao" → tách mô tả
+        * "1000 (200)" → tách giá trị
+
+        3. Format số sai
+
+        * "04.xxx" → "4.xxx"
+        * giữ dấu ngoặc cho số âm
+
+        4. Span cell sai / thiếu
+
+        * `{id}` / `@id` có thể sai
+        * có thể thiếu span cần thiết
+
+        5. Merge sai (dính hàng/cột)
+        Dấu hiệu:
+
+        * nhiều `\>` hoặc `\^`
+        * nội dung không cùng semantic
+
+        → phải split lại đúng cấu trúc
+
+        6. Split sai (bị tách hàng/cột)
+        Dấu hiệu:
+
+        * hàng trống bất thường
+        * nội dung 1 hàng nằm ở nhiều hàng
+
+        → phải merge lại
+
+        7. Dính ô theo chiều ngang
+
+        * 1 ô chứa nhiều nội dung
+        * ô bên cạnh bị trống
+
+        → tách lại
+
+        8. Dính ô theo chiều dọc
+
+        * có `\^`
+        → phân bổ lại đúng hàng
+
+        ========================
+        SPAN / REF RESOLUTION
+        ========================
+
+        * Không tin tuyệt đối `{id}`, `@id`
+        * Nếu span hợp lý → giữ
+        * Nếu span sai:
+        → bỏ hoặc sửa
+
+        Nếu phát hiện:
+
+        * nội dung không cùng nhóm
+        * giá trị không liên quan
+        * mã số không cùng logic
+
+        → BỎ span
+
+        Nếu thiếu span:
+        → tạo span dựa trên nội dung lặp
+
+        ========================
+        QUY TẮC ÁNH XẠ (CRITICAL)
+        ============================
+
+        Khi một dòng có nhiều phần tử:
+
+        * codes = danh sách mã
+        * descriptions = tách theo cụm nghĩa
+        * values = tách theo pattern số
+
+        Ánh xạ:
+        code[i] ↔ description[i] ↔ value[i]
+
+        Nếu không khớp:
+
+        * giữ thứ tự
+        * thiếu thì để trống
+        * KHÔNG suy đoán
+
+        ========================
+        NGUYÊN TẮC SUY LUẬN
+        ======================
+
+        Ưu tiên:
+        semantic correctness > layout OCR > span annotation
+
+        * Không tin hoàn toàn OCR
+        * Dùng nội dung để quyết định cấu trúc
+        * Dùng pattern bảng (header/body, numeric alignment)
+
+        ========================
+        QUY TRÌNH XỬ LÝ
+        ==================
+
+        Bước 1: Parse bảng
+
+        * xác định số cột logic
+        * xác định header
+
+        Bước 2: Clean OCR
+
+        * bỏ ký tự rác (?, %, e…)
+        * điền vào những ô không có giá trị ký hiệu "-"
+        * sửa chính tả cơ bản        
+
+        Bước 3: Detect merge lỗi
+
+        * nếu có `\>` hoặc `\^` → split
+
+        Bước 4: Detect split lỗi
+
+        * nếu hàng bị tách → merge lại
+
+        Bước 5: Xử lý multi-entity
+
+        * split code / description / value
+
+        Bước 6: Fix span
+
+        * kiểm tra `{id}`, `@id`
+        * sửa / bỏ / thêm
+
+        Bước 7: Align bảng
+
+        * mỗi ô 1 nội dung
+        * nếu trong mỗi ô chỉ có 1 giá trị thì giữ nguyên vì giá trị đó đã đúng, 
+        * Không thay đổi vị trị của giá trị trong cell nếu đã đúng
+        * Chỉ phân tác ô có nhiều hơn hai giá trị
+        * không còn cell “trống giả”
+
+        Bước 8: Chuẩn hóa số
+
+        Bước 9: Rebuild bảng
+
+        * mỗi dòng đúng 1 mã (nếu có)
+
+        ========================
+         RÀNG BUỘC NGHIÊM NGẶT
+        ========================
+
+        * Không mất dữ liệu
+        * Không tự sinh dữ liệu
+        * Không giữ lỗi OCR rõ ràng
+        * Không giữ cell multi-entity
+        * Không giữ dòng multi-code
+
+        ========================
+         VALIDATION
+        ============
+
+        * Mỗi dòng có đúng 1 mã?
+        * Có cell chứa nhiều giá trị?
+        * Có mất dữ liệu không?
+        * Span có hợp lý không?
+        * Còn `\>` hoặc `\^` sai không?
+
+        Nếu sai → sửa lại trước khi output
+
+        ========================
+        OUTPUT
+        =========
+
+        * Markdown table hợp lệ
+        * Giữ `{id}`, `@id` nếu đúng
+        * Không giải thích
+        * Không thêm text ngoài bảng
+
+        ========================
+         VÍ DỤ
+        ========
+
+        INPUT:
+        | 222 223 | Nguyên giá Giá trị khấu hao lũy kế | | 1000 (200) | 900 (150) |
+
+        OUTPUT:
+        | 222 | Nguyên giá | | 1000 | 900 |
+        | 223 | Giá trị khấu hao lũy kế | | (200) | (150) |
+        ========================
+         NHIỆM VỤ
+        ===========
+    

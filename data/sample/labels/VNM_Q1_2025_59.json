@@ -1,0 +1,694 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        339,
+        95
+      ],
+      "text": "Tên"
+    },
+    {
+      "position": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "bbox": [
+        339,
+        0,
+        701,
+        95
+      ],
+      "text": "Trụ sở"
+    },
+    {
+      "position": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "bbox": [
+        701,
+        0,
+        956,
+        95
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "bbox": [
+        956,
+        0,
+        1273,
+        46
+      ],
+      "text": "Lợi ích kinh tế"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        46,
+        1109,
+        95
+      ],
+      "text": "31/3/2025"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        46,
+        1273,
+        95
+      ],
+      "text": "1/1/2025"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        95,
+        339,
+        161
+      ],
+      "text": "Các công ty con sở hữu trực tiếp"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        95,
+        701,
+        161
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        95,
+        956,
+        161
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        95,
+        1109,
+        161
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        95,
+        1273,
+        161
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        161,
+        339,
+        284
+      ],
+      "text": "Công ty TNHH Một\nThành viên bò Sữa\nViệt Nam"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        161,
+        701,
+        284
+      ],
+      "text": "10 Tân Trào, Phường Tân\nPhú, Quận 7, Thành phố\nHồ Chí Minh"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        161,
+        956,
+        284
+      ],
+      "text": "Chăn nuôi bò sữa"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        161,
+        1109,
+        284
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        161,
+        1273,
+        284
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        284,
+        339,
+        440
+      ],
+      "text": "Công ty TNHH Một\nThành viên Bò Sữa\nThống Nhất\nThanh Hóa"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        284,
+        701,
+        440
+      ],
+      "text": "Khu phố 1, Thị trấn Thống\nnhất, Huyện Yên Định\nTỉnh Thanh Hóa"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        284,
+        956,
+        440
+      ],
+      "text": "Sản xuất sữa và\nchăn nuôi gia súc"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        284,
+        1109,
+        440
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        284,
+        1273,
+        440
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        440,
+        339,
+        589
+      ],
+      "text": "Driftwood Dairy\nHolding Corporation"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        440,
+        701,
+        589
+      ],
+      "text": "Số 10724, giao lộ Lower\nAzusa và El Monte\nBoulevards, California\n91731-1390, Mỹ"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        440,
+        956,
+        589
+      ],
+      "text": "Sản xuất và kinh\ndoanh sữa"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        440,
+        1109,
+        589
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        440,
+        1273,
+        589
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        589,
+        339,
+        770
+      ],
+      "text": "Angkor Dairy Products\nCo., Ltd."
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        589,
+        701,
+        770
+      ],
+      "text": "Lô P2-096 Và P2-097, Đặc\nkhu kinh tế Phnom Penh\n(PPSEZ), Quốc lộ 4, Khan\nPosenchey, Phnom Penh\nVương Quốc Campuchia"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        589,
+        956,
+        770
+      ],
+      "text": "Sản xuất và kinh\ndoanh sữa"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        589,
+        1109,
+        770
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        589,
+        1273,
+        770
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        770,
+        339,
+        886
+      ],
+      "text": "Công ty cổ phần\nĐường Việt Nam"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        770,
+        701,
+        886
+      ],
+      "text": "Thôn Thủy Xương, Xã\nSuối Hiệp, Huyện Diên\nKhánh, Tỉnh Khánh Hòa"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        770,
+        956,
+        886
+      ],
+      "text": "Sản xuất và tinh\nluyện đường"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        770,
+        1109,
+        886
+      ],
+      "text": "65,00%"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        770,
+        1273,
+        886
+      ],
+      "text": "65,00%"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        886,
+        339,
+        1043
+      ],
+      "text": "Lao-Jagro\nDevelopment\nXiengkhouang Co.\nLtd."
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        886,
+        701,
+        1043
+      ],
+      "text": "Làng Boungvene, Quận\nPaek, Tinh Xiengkhouang,\nLào"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        886,
+        956,
+        1043
+      ],
+      "text": "Chăn nuôi bò sữa\nvà kinh doanh\nsản phẩm nông\nnghiệp"
+    },
+    {
+      "position": [
+        8,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        886,
+        1109,
+        1043
+      ],
+      "text": "90,32%"
+    },
+    {
+      "position": [
+        8,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        886,
+        1273,
+        1043
+      ],
+      "text": "87,32%"
+    },
+    {
+      "position": [
+        9,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1043,
+        339,
+        1257
+      ],
+      "text": "Tổng Công ty Chăn\nNuôi Việt Nam - Công\nty cổ phần"
+    },
+    {
+      "position": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        339,
+        1043,
+        701,
+        1257
+      ],
+      "text": "519 Minh Khai, Phường\nVĩnh Tuy, Quận Hai Bà\nTrưng, Thành phố Hà Nội"
+    },
+    {
+      "position": [
+        9,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        701,
+        1043,
+        956,
+        1257
+      ],
+      "text": "Sản xuất, chăn\nnuôi, chế biến và\nkinh doanh các\nsản phẩm từ thịt\ngia súc và gia\ncầm"
+    },
+    {
+      "position": [
+        9,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        956,
+        1043,
+        1109,
+        1257
+      ],
+      "text": "68,94%"
+    },
+    {
+      "position": [
+        9,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1109,
+        1043,
+        1273,
+        1257
+      ],
+      "text": "68,94%"
+    }
+  ]
+}

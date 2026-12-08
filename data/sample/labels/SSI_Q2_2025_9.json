@@ -1,0 +1,274 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        620,
+        42
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        620,
+        0,
+        888,
+        42
+      ],
+      "text": "Current period"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        888,
+        0,
+        1143,
+        42
+      ],
+      "text": "Previous period"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        42,
+        620,
+        130
+      ],
+      "text": "Unrealized and realized gain from foreign\nexchange rate difference"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        620,
+        42,
+        888,
+        130
+      ],
+      "text": "15,776,504,724"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        888,
+        42,
+        1143,
+        130
+      ],
+      "text": "15,531,515,629"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        130,
+        620,
+        194
+      ],
+      "text": "Dividend from investments in subsidiaries\nassociates, and joint ventures"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        620,
+        130,
+        888,
+        194
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        888,
+        130,
+        1143,
+        194
+      ],
+      "text": "13,291,396,500"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        194,
+        620,
+        258
+      ],
+      "text": "Demand deposit interest income and deposits\nof less than three (03) months maturity"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        620,
+        194,
+        888,
+        258
+      ],
+      "text": "13,112,883,094"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        888,
+        194,
+        1143,
+        258
+      ],
+      "text": "15,118,408,765"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        258,
+        620,
+        295
+      ],
+      "text": "Other investment income"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        620,
+        258,
+        888,
+        295
+      ],
+      "text": "21,383,629,138"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        888,
+        258,
+        1143,
+        295
+      ],
+      "text": "45,976,478,632"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        295,
+        620,
+        354
+      ],
+      "text": "Total"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        620,
+        295,
+        888,
+        354
+      ],
+      "text": "50,273,016,956"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        888,
+        295,
+        1143,
+        354
+      ],
+      "text": "89,917,799,526"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Python / environment
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Secrets (keep only the template)
+.env
+.env.*
+!.env.example
+
+# Checkpoint is about 110 MB, above GitHub's 100 MB file limit: release it elsewhere
+models/
+# Third-party benchmark copies (about 1 GB)
+vendor/
+# Early experiments with hard-coded credentials
+legacy/
+# Local run outputs
+artifacts/
+
+# Data: keep only the small evaluation sample (labels, ground-truth HTML/Markdown, a few images)
+data/*
+!data/sample/
+
+# Internal notes
+docs/run-notes-vi.md
+docs/original-files.json
+docs/path-map.json

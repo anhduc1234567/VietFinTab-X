@@ -1,0 +1,229 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        227,
+        43
+      ],
+      "text": "Company name"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        227,
+        0,
+        565,
+        43
+      ],
+      "text": "Established under"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        565,
+        0,
+        795,
+        43
+      ],
+      "text": "Business sector"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        795,
+        0,
+        1006,
+        43
+      ],
+      "text": "Charter capital"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1006,
+        0,
+        1143,
+        43
+      ],
+      "text": "% holding"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        43,
+        227,
+        217
+      ],
+      "text": "SSI International\nCorporation"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        227,
+        43,
+        565,
+        217
+      ],
+      "text": "Established in the United\nStates under Business\nRegistration No.\n090813396 - 4724807\ndated 27 August 2009."
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        565,
+        43,
+        795,
+        217
+      ],
+      "text": "Real estate\nbusiness"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        795,
+        43,
+        1006,
+        217
+      ],
+      "text": "18,499,870.31\nUSD"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1006,
+        43,
+        1143,
+        217
+      ],
+      "text": "76.15%"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        217,
+        227,
+        504
+      ],
+      "text": "SSI Digital\nTechnology Joint\nStock Company"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        227,
+        217,
+        565,
+        504
+      ],
+      "text": "Certificate of Enterprise\nRegistration of a Joint Stock\nCompany issued by Hanoi\nDepartment of Planning and\nInvestment. Initially, the\nCompany operated under\nthe Business Registration\nCertificate No. 0109944126\ndated 25 March 2022."
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        565,
+        217,
+        795,
+        504
+      ],
+      "text": "Scientific\nresearch and\ntechnological\ndevelopment\nManagement\nconsulting,\nprogramming,\netc"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        795,
+        217,
+        1006,
+        504
+      ],
+      "text": "200,000,000,000\nVND"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1006,
+        217,
+        1143,
+        504
+      ],
+      "text": "68.54%"
+    }
+  ]
+}

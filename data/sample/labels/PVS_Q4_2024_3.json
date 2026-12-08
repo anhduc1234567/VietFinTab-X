@@ -1,0 +1,484 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        550,
+        96
+      ],
+      "text": "Công ty"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        0,
+        787,
+        96
+      ],
+      "text": "Địa điểm"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        0,
+        1016,
+        96
+      ],
+      "text": "Tỷ lệ\nsở hữu"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        0,
+        1358,
+        96
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        96,
+        550,
+        176
+      ],
+      "text": "Rong Doi MV12 Private Limited"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        96,
+        787,
+        176
+      ],
+      "text": "Singapore"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        96,
+        1016,
+        176
+      ],
+      "text": "33,00%"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        96,
+        1358,
+        176
+      ],
+      "text": "Dịch vụ khai thác kho\nchứa nổi (FSO)"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        176,
+        550,
+        283
+      ],
+      "text": "Malaysia VietNam Offshore Terminal\n(Labuan) Limited"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        176,
+        787,
+        283
+      ],
+      "text": "Malaysia"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        176,
+        1016,
+        283
+      ],
+      "text": "49,00%"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        176,
+        1358,
+        283
+      ],
+      "text": "Dịch vụ khai thác kho\nchứa nổi (FSO)"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        283,
+        550,
+        385
+      ],
+      "text": "Vietnam Offshore Floating Terminal\n(Ruby) Limited"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        283,
+        787,
+        385
+      ],
+      "text": "Malaysia"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        283,
+        1016,
+        385
+      ],
+      "text": "60,00%"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        283,
+        1358,
+        385
+      ],
+      "text": "Dịch vụ khai thác kho\nnổi chứa, xử lý và xuất\ndầu thô (FPSO)"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        385,
+        550,
+        475
+      ],
+      "text": "PTSC South East Asia Private Limited"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        385,
+        787,
+        475
+      ],
+      "text": "Singapore"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        385,
+        1016,
+        475
+      ],
+      "text": "51,00%"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        385,
+        1358,
+        475
+      ],
+      "text": "Dịch vụ khai thác kho\nchứa nổi (FSO)"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        475,
+        550,
+        612
+      ],
+      "text": "PTSC Asia Pacific Private Limited"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        475,
+        787,
+        612
+      ],
+      "text": "Singapore"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        475,
+        1016,
+        612
+      ],
+      "text": "51,00%"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        475,
+        1358,
+        612
+      ],
+      "text": "Dịch vụ khai thác kho\nnổi chứa, xử lý và xuất\ndầu thô (FPSO)"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        612,
+        550,
+        703
+      ],
+      "text": "Công ty Cổ phần Chế tạo Giàn khoan Dầu\nkhí"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        612,
+        787,
+        703
+      ],
+      "text": "Việt Nam"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        612,
+        1016,
+        703
+      ],
+      "text": "28,75%"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        612,
+        1358,
+        703
+      ],
+      "text": "Dịch vụ chế tạo, lắp đặt\ncông trình dầu khí"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        703,
+        550,
+        769
+      ],
+      "text": "Công ty Cổ phần Cảng Tổng hợp Thị Vải"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        703,
+        787,
+        769
+      ],
+      "text": "Việt Nam"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        703,
+        1016,
+        769
+      ],
+      "text": "21,46%"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1016,
+        703,
+        1358,
+        769
+      ],
+      "text": "Dịch vụ căn cứ cảng"
+    }
+  ]
+}

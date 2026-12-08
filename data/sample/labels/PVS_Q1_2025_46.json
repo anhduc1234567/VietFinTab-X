@@ -1,0 +1,334 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        995,
+        79
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        0,
+        1347,
+        79
+      ],
+      "text": "31/03/2025\nVND"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        79,
+        995,
+        163
+      ],
+      "text": "Block B Gas Pipeline Project _ Detailed design, procurement, construction,\ninstallation of onshore pipeline, stations and testing with SWPOC"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        79,
+        1347,
+        163
+      ],
+      "text": "874,560,084,096"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        163,
+        995,
+        243
+      ],
+      "text": "Tender package No 4.9: construction, equipment, installation and construction\ndesign drawings of aircraft fuel supply system"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        163,
+        1347,
+        243
+      ],
+      "text": "140,895,225,178"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        243,
+        995,
+        281
+      ],
+      "text": "CHW2204 Project"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        243,
+        1347,
+        281
+      ],
+      "text": "122,772,786,319"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        281,
+        995,
+        327
+      ],
+      "text": "GE structural steel fabrication projection"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        281,
+        1347,
+        327
+      ],
+      "text": "28,135,019.167"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        327,
+        995,
+        371
+      ],
+      "text": "Supply of Dung Quat oil Refinery"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        327,
+        1347,
+        371
+      ],
+      "text": "21,230,350,566"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        371,
+        995,
+        415
+      ],
+      "text": "Long Phu Thermal Power Plant 1 project"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        371,
+        1347,
+        415
+      ],
+      "text": "19,546,145,412"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        415,
+        995,
+        460
+      ],
+      "text": "Supply of FPSO service"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        415,
+        1347,
+        460
+      ],
+      "text": "13,098,119,781"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        460,
+        995,
+        506
+      ],
+      "text": "Supply of technology service vessels"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        460,
+        1347,
+        506
+      ],
+      "text": "7,123,926,139"
+    },
+    {
+      "position": [
+        9,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        506,
+        995,
+        548
+      ],
+      "text": "Baltec structural steel fabrication project"
+    },
+    {
+      "position": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        506,
+        1347,
+        548
+      ],
+      "text": "7,093,095,796"
+    },
+    {
+      "position": [
+        10,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        548,
+        995,
+        601
+      ],
+      "text": "Quang Trach 1 Thermal Power Plant EPC Project"
+    },
+    {
+      "position": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        995,
+        548,
+        1347,
+        601
+      ],
+      "text": "06,666,315,844"
+    }
+  ]
+}

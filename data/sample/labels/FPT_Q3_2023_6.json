@@ -1,0 +1,679 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        225,
+        122
+      ],
+      "text": "Tên công ty con"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        0,
+        550,
+        122
+      ],
+      "text": "Nơi thành lập và hoạt động"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        0,
+        744,
+        122
+      ],
+      "text": "Tỷ lệ phần\nsở hữu (trực tiếp\nvà gián tiếp)"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        0,
+        878,
+        122
+      ],
+      "text": "Tỷ lệ quyền\nbiểu quyết"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        0,
+        1221,
+        122
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        122,
+        225,
+        256
+      ],
+      "text": "Công ty TNHH Hệ\nthống Thông tin FPT"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        122,
+        550,
+        256
+      ],
+      "text": "Tầng 22, tòa nhà Keangnam\nLandmark 72, E6, Phạm Hùng,\nMễ Trì, Từ Liêm,\nHà Nội"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        122,
+        744,
+        256
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        122,
+        878,
+        256
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        122,
+        1221,
+        256
+      ],
+      "text": "Cung cấp giải pháp phần mềm\nứng dụng, dịch vụ ERP, dịch vụ\ncông nghệ thông tin, tích hợp hệ\nthống"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        256,
+        225,
+        386
+      ],
+      "text": "Công ty TNHH Phần\nmềm FPT"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        256,
+        550,
+        386
+      ],
+      "text": "11 Tầng 6-12, tòa nhà FPT Cầu\nGiấy, phố Duy Tân, quận Cầu\nGiấy, Hà Nội"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        256,
+        744,
+        386
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        256,
+        878,
+        386
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        256,
+        1221,
+        386
+      ],
+      "text": "Cung cấp các dịch vụ và sản phẩm\nphần mềm"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        386,
+        225,
+        515
+      ],
+      "text": "Công ty Cổ phần\nViễn thông FPT (i)"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        386,
+        550,
+        515
+      ],
+      "text": "Tầng 2, tòa nhà FPT Cầu Giấy\nphố Duy Tân, Quận Cầu Giấy,\nHà Nội"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        386,
+        744,
+        515
+      ],
+      "text": "45,66%"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        386,
+        878,
+        515
+      ],
+      "text": "45,66%"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        386,
+        1221,
+        515
+      ],
+      "text": "Cung cấp các dịch vụ ADSL, cho\nthuê đường truyền, quảng cáo\ntrực tuyến và các dịch vụ trực\ntuyến khác"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        515,
+        225,
+        645
+      ],
+      "text": "Công ty TNHH Giáo\ndục FPT"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        515,
+        550,
+        645
+      ],
+      "text": "Khu công nghệ cao Hòa Lạc, Km\n29, Đại lộ Thăng Long, Huyện\nHuyện Thạch Thất, Hà Nội"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        515,
+        744,
+        645
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        515,
+        878,
+        645
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        515,
+        1221,
+        645
+      ],
+      "text": "Chỉ Cung cấp dịch vụ đào tạo và công\nnghệ"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        645,
+        225,
+        774
+      ],
+      "text": "Công ty Cổ phần\nDịch vụ Trực tuyến\nFPT"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        645,
+        550,
+        774
+      ],
+      "text": "14 Lô L 29B-31B-33B, đường Tân\nThuận, Phường Tân Thuận\nĐông, quận 7, thành phố Hồ"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        645,
+        744,
+        774
+      ],
+      "text": "49,52%"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        645,
+        878,
+        774
+      ],
+      "text": "80,15%"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        645,
+        1221,
+        774
+      ],
+      "text": "Cung cấp các dịch vụ trực tuyến"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        774,
+        225,
+        945
+      ],
+      "text": "Công ty TNHH Đầu\ntư vấn FPT"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        774,
+        550,
+        945
+      ],
+      "text": "Chí Minh\n- Số 10 phố Phạm Văn Bạch,\nphường Dịch Vọng, quận Cầu\nGiấy, TP. Hà Nội"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        774,
+        744,
+        945
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        774,
+        878,
+        945
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        774,
+        1221,
+        945
+      ],
+      "text": "Trên Hoạt động hỗ trợ dịch vụ tài chính\nchính (hoạt động tư vấn đầu tư,\nkhông bao gồm tư vấn pháp luật,\ntài chính)"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        945,
+        225,
+        1073
+      ],
+      "text": "Công ty TNHH FPT\nSmart Cloud"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        945,
+        550,
+        1073
+      ],
+      "text": "Số 10 phố Phạm Văn Bạch,\nPhường Dịch Vọng, Quận Cầu Giấy\nCầu Giấy, TP. Hà Nội"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        945,
+        744,
+        1073
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        945,
+        878,
+        1073
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        945,
+        1221,
+        1073
+      ],
+      "text": "Thời gian Hoạt động dịch vụ công nghệ\nthông tin và dịch vụ khác liên quan\nđể quản lý máy vi tính"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1073,
+        225,
+        1197
+      ],
+      "text": "Công ty TNHH FPT\nDigital"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        225,
+        1073,
+        550,
+        1197
+      ],
+      "text": "- Số 10 phố Phạm Văn Bạch,\nphường Dịch Vọng, Quận Cầu Giấy\nGiấy, TP. Hà Nội"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        550,
+        1073,
+        744,
+        1197
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        8,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        744,
+        1073,
+        878,
+        1197
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        8,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        878,
+        1073,
+        1221,
+        1197
+      ],
+      "text": "Cung cấp dịch vụ tư vấn chuyển\nđổi số"
+    }
+  ]
+}

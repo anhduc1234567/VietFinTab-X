@@ -1,0 +1,499 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        877,
+        38
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        0,
+        1092,
+        38
+      ],
+      "text": "Cuối kỳ"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        0,
+        1303,
+        38
+      ],
+      "text": "Đầu năm"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        38,
+        877,
+        75
+      ],
+      "text": "Các khoản phải thu"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        38,
+        1092,
+        75
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        38,
+        1303,
+        75
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        75,
+        877,
+        113
+      ],
+      "text": "Các công ty thành viên thuộc Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        75,
+        1092,
+        113
+      ],
+      "text": "1,553,677"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        75,
+        1303,
+        113
+      ],
+      "text": "1,457,902"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        113,
+        877,
+        180
+      ],
+      "text": "Các công ty liên doanh/liên doanh điều hành/hợp đồng phân chia\nsản phẩm dâu khí của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        113,
+        1092,
+        180
+      ],
+      "text": "30,940,894"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        113,
+        1303,
+        180
+      ],
+      "text": "33,388,850"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        180,
+        877,
+        228
+      ],
+      "text": "Các công ty liên doanh của Tổng Công ty"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        180,
+        1092,
+        228
+      ],
+      "text": "1,674,200"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        180,
+        1303,
+        228
+      ],
+      "text": "4,641,958"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        228,
+        877,
+        291
+      ],
+      "text": "Các khoản phải trả"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        228,
+        1092,
+        291
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        228,
+        1303,
+        291
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        291,
+        877,
+        338
+      ],
+      "text": "Các công ty thành viên thuộc Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        291,
+        1092,
+        338
+      ],
+      "text": "5,815,366"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        291,
+        1303,
+        338
+      ],
+      "text": "5,337,420"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        338,
+        877,
+        402
+      ],
+      "text": "Các công ty liên doanh/liên doanh điều hành/hợp đồng phân chia\nsản phẩm dầu khí của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        338,
+        1092,
+        402
+      ],
+      "text": "755,492"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        338,
+        1303,
+        402
+      ],
+      "text": "122,541"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        402,
+        877,
+        446
+      ],
+      "text": "Phải trả Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        402,
+        1092,
+        446
+      ],
+      "text": "4,474,080"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        402,
+        1303,
+        446
+      ],
+      "text": "6,706,354"
+    },
+    {
+      "position": [
+        9,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        446,
+        877,
+        491
+      ],
+      "text": "Vốn góp của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam trong BCC"
+    },
+    {
+      "position": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        446,
+        1092,
+        491
+      ],
+      "text": "10,960,358"
+    },
+    {
+      "position": [
+        9,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        446,
+        1303,
+        491
+      ],
+      "text": "11,882,695"
+    },
+    {
+      "position": [
+        10,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        491,
+        877,
+        542
+      ],
+      "text": "Các công ty liên doanh của Tổng Công ty"
+    },
+    {
+      "position": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        877,
+        491,
+        1092,
+        542
+      ],
+      "text": "1,295,892"
+    },
+    {
+      "position": [
+        10,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1092,
+        491,
+        1303,
+        542
+      ],
+      "text": "1,081,123"
+    }
+  ]
+}

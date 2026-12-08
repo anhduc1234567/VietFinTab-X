@@ -1,0 +1,424 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        659,
+        107
+      ],
+      "text": "Name"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        0,
+        895,
+        107
+      ],
+      "text": "Place of\nincorporation\nand operation"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        0,
+        1098,
+        107
+      ],
+      "text": "Ownership\n(%)"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        0,
+        1272,
+        107
+      ],
+      "text": "Voting right\n(%)"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        107,
+        659,
+        165
+      ],
+      "text": "Rong Doi MV12 Private Limited"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        107,
+        895,
+        165
+      ],
+      "text": "Singapore"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        107,
+        1098,
+        165
+      ],
+      "text": "33.00"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        107,
+        1272,
+        165
+      ],
+      "text": "33.00"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        165,
+        659,
+        209
+      ],
+      "text": "PTSC South East Asia Private Limited"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        165,
+        895,
+        209
+      ],
+      "text": "Singapore"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        165,
+        1098,
+        209
+      ],
+      "text": "51.00"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        165,
+        1272,
+        209
+      ],
+      "text": "50.00"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        209,
+        659,
+        250
+      ],
+      "text": "PTSC Asia Pacific Private Limited"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        209,
+        895,
+        250
+      ],
+      "text": "Singapore"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        209,
+        1098,
+        250
+      ],
+      "text": "51.00"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        209,
+        1272,
+        250
+      ],
+      "text": "50.00"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        250,
+        659,
+        296
+      ],
+      "text": "Malaysia Vietnam Offshore Terminal (Labuan) Limited"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        250,
+        895,
+        296
+      ],
+      "text": "Malaysia"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        250,
+        1098,
+        296
+      ],
+      "text": "49.00"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        250,
+        1272,
+        296
+      ],
+      "text": "50.00"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        296,
+        659,
+        349
+      ],
+      "text": "Vietnam Offshore Floating Terminal (Ruby) Limited"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        296,
+        895,
+        349
+      ],
+      "text": "Malaysia"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        296,
+        1098,
+        349
+      ],
+      "text": "60.00"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        296,
+        1272,
+        349
+      ],
+      "text": "50.00"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        349,
+        659,
+        407
+      ],
+      "text": "PetroVietnam Marine Shipyard Joint Stock Company"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        659,
+        349,
+        895,
+        407
+      ],
+      "text": "Vietnam"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        349,
+        1098,
+        407
+      ],
+      "text": "28.75"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1098,
+        349,
+        1272,
+        407
+      ],
+      "text": "28.75"
+    }
+  ]
+}

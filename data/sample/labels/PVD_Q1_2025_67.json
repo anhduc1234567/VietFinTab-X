@@ -1,0 +1,184 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        810,
+        45
+      ],
+      "text": "9. Chi phí thuế thu nhập doanh nghiệp hiện hành"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        810,
+        0,
+        1041,
+        45
+      ],
+      "text": "Quý 1/2025"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1041,
+        0,
+        1297,
+        45
+      ],
+      "text": "Quý 1/2024"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        45,
+        810,
+        120
+      ],
+      "text": "- Chi phí Thuế thu nhập doanh nghiệp tính trên thu nhập\nchịu Thuế năm hiện hành"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        810,
+        45,
+        1041,
+        120
+      ],
+      "text": "2,019,396"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1041,
+        45,
+        1297,
+        120
+      ],
+      "text": "2,702,783"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        120,
+        810,
+        192
+      ],
+      "text": "- Điều chỉnh Chi phí Thuế thu nhập doanh nghiệp của các\nnăm trước vào Chi phí Thuế thu nhập hiện hành năm nay"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        810,
+        120,
+        1041,
+        192
+      ],
+      "text": "147"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1041,
+        120,
+        1297,
+        192
+      ],
+      "text": "(16,300)"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        192,
+        810,
+        250
+      ],
+      "text": "Cộng"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        810,
+        192,
+        1041,
+        250
+      ],
+      "text": "2,019,543"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1041,
+        192,
+        1297,
+        250
+      ],
+      "text": "2,686,483"
+    }
+  ]
+}

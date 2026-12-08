@@ -1,0 +1,229 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        269,
+        73
+      ],
+      "text": "Tên công ty"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        269,
+        0,
+        895,
+        73
+      ],
+      "text": "Được thành lập theo"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        0,
+        1389,
+        73
+      ],
+      "text": "Ngành hoạt động"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1389,
+        0,
+        1640,
+        73
+      ],
+      "text": "Vốn điều lệ (VND)"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1640,
+        0,
+        1795,
+        73
+      ],
+      "text": "Hình thức\nsở hữu"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        73,
+        269,
+        396
+      ],
+      "text": "Công ty Cổ phần\nTập đoàn PAN\n(PAN)"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        269,
+        73,
+        895,
+        396
+      ],
+      "text": "Giấy Chứng nhận Đăng ký Doanh nghiệp Công ty\ncổ phần số 0301472704 ngày 19 tháng 10 năm\n2022 do Sở Kế hoạch và Đấu tư tỉnh Long An cấp\n(đăng ký thay đổi lần thứ 23), Ban đầu, Công ty\nhoạt động theo Giấy Chứng nhận Đăng ký Kinh\ndoanh số 4103003790 ngày 31 tháng 08 năm\n2005.\nLà doanh nghiệp niêm yết trên Sở Giao dịch\nChứng khoán Thành phố Hồ Chí Minh."
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        73,
+        1389,
+        396
+      ],
+      "text": "Trồng trọt, chăn nuôi hỗn hợp; Hoạt\nđộng dịch vụ chăn nuôi; Dịch vụ sau thu\nhoạch; và Hoạt động dịch vụ trồng trọt;\nDịch vụ vệ sinh nhà cửa; Tư vấn đầu tư\n(trừ tư vấn tài chính); Dịch vụ tư vấn\nquản lý (trừ tư vấn tài chính, kinh tế,\npháp luật); Dịch vụ nghiên cứu thị\ntrường."
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1389,
+        73,
+        1640,
+        396
+      ],
+      "text": "2.162.945.800.000"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1640,
+        73,
+        1795,
+        396
+      ],
+      "text": "Trực tiếp"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        396,
+        269,
+        577
+      ],
+      "text": "Quỹ Đầu tư công\nnghệ số và Y tế Việt\nNam(tên cũ là Quỹ\nĐầu tư công nghệ số\nViệt Nam)"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        269,
+        396,
+        895,
+        577
+      ],
+      "text": "Giấy Chứng nhận Đăng ký lập quỹ thành viên số\n38/GCN-UBCK do Chủ tịch Ủy ban chứng khoán\nnhà nước cấp ngày 29 tháng 09 năm 2021 và giấy\nchứng nhận điều chỉnh số 53/GCN-UBCK ngày 15\ntháng 05 năm 2023."
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        895,
+        396,
+        1389,
+        577
+      ],
+      "text": "Đầu tư vào chứng khoản hoặc các\ndạng tài sản đầu tư khác."
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1389,
+        396,
+        1640,
+        577
+      ],
+      "text": "50.000.000.000"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1640,
+        396,
+        1795,
+        577
+      ],
+      "text": "Trực tiếp"
+    }
+  ]
+}

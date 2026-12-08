@@ -1,0 +1,3 @@
+# Optional TEDS dependencies. Original environment versions were not recorded.
+numpy
+table-recognition-metric

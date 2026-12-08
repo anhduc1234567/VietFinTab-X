@@ -1,0 +1,1159 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        64,
+        107
+      ],
+      "text": "TT"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        0,
+        417,
+        107
+      ],
+      "text": "Tên công ty"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        0,
+        685,
+        107
+      ],
+      "text": "Tên viết tắt"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        0,
+        830,
+        107
+      ],
+      "text": "Tỷ lệ biểu\nquyết (%)\n(*)"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        0,
+        975,
+        107
+      ],
+      "text": "Tỷ lệ\nlợi ích\n(%)"
+    },
+    {
+      "position": [
+        0,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        0,
+        1487,
+        107
+      ],
+      "text": "Trụ sở chính"
+    },
+    {
+      "position": [
+        0,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        0,
+        1911,
+        107
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        107,
+        64,
+        188
+      ],
+      "text": "83"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        107,
+        417,
+        188
+      ],
+      "text": "Công ty Cỏ phần Dịch vụ\nAn ninh mạng Vincss"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        107,
+        685,
+        188
+      ],
+      "text": "Công ty VinCSS"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        107,
+        830,
+        188
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        107,
+        975,
+        188
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        107,
+        1487,
+        188
+      ],
+      "text": "Khu đô thị Vinhomes Riverside(1)"
+    },
+    {
+      "position": [
+        1,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        107,
+        1911,
+        188
+      ],
+      "text": "Nghiên cứu khoa học và phát\ntriển công nghệ"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        188,
+        64,
+        298
+      ],
+      "text": "84"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        188,
+        417,
+        298
+      ],
+      "text": "Công ty Cổ phần Sản\nxuất và Kinh doanh Phần\nmềm VinhMS"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        188,
+        685,
+        298
+      ],
+      "text": "Công ty VinhMS"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        188,
+        830,
+        298
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        188,
+        975,
+        298
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        2,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        188,
+        1487,
+        298
+      ],
+      "text": "Khu đô thị Vinhomes Riverside(1)"
+    },
+    {
+      "position": [
+        2,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        188,
+        1911,
+        298
+      ],
+      "text": "Sản xuất phần mềm"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        298,
+        64,
+        448
+      ],
+      "text": "85"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        298,
+        417,
+        448
+      ],
+      "text": "Công ty Cổ phần Giải\npháp Công nghệ Thông\ntin và Hạ tầng Truyền dẫn\nVinITIS"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        298,
+        685,
+        448
+      ],
+      "text": "Công ty VinITIS"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        298,
+        830,
+        448
+      ],
+      "text": "80,00"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        298,
+        975,
+        448
+      ],
+      "text": "55,78"
+    },
+    {
+      "position": [
+        3,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        298,
+        1487,
+        448
+      ],
+      "text": "Khu đô thị Vinhomes Riverside(1)"
+    },
+    {
+      "position": [
+        3,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        298,
+        1911,
+        448
+      ],
+      "text": "Xử lý dữ liệu, cho thuê và các\nhoạt động liên quan"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        448,
+        64,
+        524
+      ],
+      "text": "86"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        448,
+        417,
+        524
+      ],
+      "text": "Công ty Cổ phần Vin3S"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        448,
+        685,
+        524
+      ],
+      "text": "Công ty Vin3S"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        448,
+        830,
+        524
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        448,
+        975,
+        524
+      ],
+      "text": "85,43"
+    },
+    {
+      "position": [
+        4,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        448,
+        1487,
+        524
+      ],
+      "text": "Khu đô thị Vinhomes Riverside(1)"
+    },
+    {
+      "position": [
+        4,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        448,
+        1911,
+        524
+      ],
+      "text": "Thiết lập trang thông tin\nthương mại điện tử"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        524,
+        64,
+        672
+      ],
+      "text": "87"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        524,
+        417,
+        672
+      ],
+      "text": "Công ty Cổ phần Nghiên\ncứu và ứng dụng Trí tuệ\nnhân tạo VinAl"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        524,
+        685,
+        672
+      ],
+      "text": "Công ty VinAl"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        524,
+        830,
+        672
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        524,
+        975,
+        672
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        524,
+        1487,
+        672
+      ],
+      "text": "Tòa nhà văn phòng Symphony\nĐường Chu Huy Mân, Khu đô thị sinh\nthái Vinhomes Riverside, Phường\nPhúc Lợi, Quận Long Biên, Thành phố"
+    },
+    {
+      "position": [
+        5,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        524,
+        1911,
+        672
+      ],
+      "text": "Nghiên cứu khoa học và phát\ntriển công nghệ trong lĩnh vực\nkhoa học kỹ thuật và công\nnghệ"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        672,
+        64,
+        860
+      ],
+      "text": "88"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        672,
+        417,
+        860
+      ],
+      "text": "Công ty Cổ phần\nVinBigData"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        672,
+        685,
+        860
+      ],
+      "text": "Công ty\nVinBig Data"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        672,
+        830,
+        860
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        672,
+        975,
+        860
+      ],
+      "text": "65,00"
+    },
+    {
+      "position": [
+        6,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        672,
+        1487,
+        860
+      ],
+      "text": "Hà Nội, Việt Nam\nTòa nhà văn phòng Symphony,\nĐường Chu Huy Mân, Khu đô thị sinh\nthái Vinhomes Riverside, Phường\nPhúc Lợi, Quận Long Biên, Thành phố\nHà Nội, Việt Nam"
+    },
+    {
+      "position": [
+        6,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        672,
+        1911,
+        860
+      ],
+      "text": "Nghiên cứu khoa học và phát\ntriển công nghệ trong lĩnh vực\nkhoa học kỹ thuật và công\nnghệ"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        860,
+        64,
+        993
+      ],
+      "text": "89"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        860,
+        417,
+        993
+      ],
+      "text": "Công ty Cổ phần Đầu tư\nBảo Lai"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        860,
+        685,
+        993
+      ],
+      "text": "Công ty Đầu tư\nBảo Lai"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        860,
+        830,
+        993
+      ],
+      "text": "96,48"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        860,
+        975,
+        993
+      ],
+      "text": "66,84"
+    },
+    {
+      "position": [
+        7,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        860,
+        1487,
+        993
+      ],
+      "text": "Số 166, Đường Phạm Văn Đồng\nPhường Xuân Đỉnh, Quận Bắc Từ\nLiêm, Hà Nội, Việt Nam"
+    },
+    {
+      "position": [
+        7,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        860,
+        1911,
+        993
+      ],
+      "text": "Khai thác khoáng sản"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        993,
+        64,
+        1111
+      ],
+      "text": "90"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        993,
+        417,
+        1111
+      ],
+      "text": "Công ty TNHH MTV Đá\nTrắng Bảo Lai"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        993,
+        685,
+        1111
+      ],
+      "text": "Công ty Đá Trắng\nBảo Lai"
+    },
+    {
+      "position": [
+        8,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        993,
+        830,
+        1111
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        8,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        993,
+        975,
+        1111
+      ],
+      "text": "66,84"
+    },
+    {
+      "position": [
+        8,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        993,
+        1487,
+        1111
+      ],
+      "text": "Thôn Hợp Nhất, Xã Thịnh Hưng\nHuyện Yên Bình, Tỉnh Yên Bái, Việt\nNam"
+    },
+    {
+      "position": [
+        8,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        993,
+        1911,
+        1111
+      ],
+      "text": "Sản xuất các sản phẩm từ đá\ntrắng"
+    },
+    {
+      "position": [
+        9,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1111,
+        64,
+        1183
+      ],
+      "text": "91"
+    },
+    {
+      "position": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        1111,
+        417,
+        1183
+      ],
+      "text": "Công ty Cổ phần Đá Cẩm\nthạch Dốc Thẳng"
+    },
+    {
+      "position": [
+        9,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        1111,
+        685,
+        1183
+      ],
+      "text": "Công ty Dốc Thẳng"
+    },
+    {
+      "position": [
+        9,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        1111,
+        830,
+        1183
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        9,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        1111,
+        975,
+        1183
+      ],
+      "text": "67,55"
+    },
+    {
+      "position": [
+        9,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        1111,
+        1487,
+        1183
+      ],
+      "text": "Thôn Ngòi Kèn, Xã Liễu Đô, Huyện\nLục Yên, Tỉnh Yên Bái, Việt Nam"
+    },
+    {
+      "position": [
+        9,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        1111,
+        1911,
+        1183
+      ],
+      "text": "Khai thác khoáng sản"
+    },
+    {
+      "position": [
+        10,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1183,
+        64,
+        1262
+      ],
+      "text": "92"
+    },
+    {
+      "position": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        64,
+        1183,
+        417,
+        1262
+      ],
+      "text": "Công ty TNHH Đá Cẩm\nThạch An Phú"
+    },
+    {
+      "position": [
+        10,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        417,
+        1183,
+        685,
+        1262
+      ],
+      "text": "Công ty An Phú"
+    },
+    {
+      "position": [
+        10,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        685,
+        1183,
+        830,
+        1262
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        10,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        830,
+        1183,
+        975,
+        1262
+      ],
+      "text": "66,84"
+    },
+    {
+      "position": [
+        10,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        975,
+        1183,
+        1487,
+        1262
+      ],
+      "text": "Thôn Khau Ca, Xã An Phú, Huyện Lục\nYên, Tỉnh Yên Bái, Việt Nam"
+    },
+    {
+      "position": [
+        10,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1487,
+        1183,
+        1911,
+        1262
+      ],
+      "text": "Sản xuất các sản phẩm từ đá\ntrắng"
+    }
+  ]
+}

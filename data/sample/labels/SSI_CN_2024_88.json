@@ -1,0 +1,274 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        617,
+        75
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        617,
+        0,
+        893,
+        75
+      ],
+      "text": "Current year"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        893,
+        0,
+        1148,
+        75
+      ],
+      "text": "Previous year\n(restated)"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        75,
+        617,
+        160
+      ],
+      "text": "Net profit after tax after deduction for setting up\nnon-shareholder reserves - VND"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        617,
+        75,
+        893,
+        160
+      ],
+      "text": "2,835,023,120,364"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        893,
+        75,
+        1148,
+        160
+      ],
+      "text": "2,134,608,899,616"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        160,
+        617,
+        199
+      ],
+      "text": "Adjustment to profit for diluted EPS - VND"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        617,
+        160,
+        893,
+        199
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        893,
+        160,
+        1148,
+        199
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        199,
+        617,
+        250
+      ],
+      "text": "Profit after adjustment - VND"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        617,
+        199,
+        893,
+        250
+      ],
+      "text": "2,835,023,120,364"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        893,
+        199,
+        1148,
+        250
+      ],
+      "text": "2,134,608,899,616"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        250,
+        617,
+        311
+      ],
+      "text": "Number of ordinary shares for calculation of\ndiluted EPS (*)"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        617,
+        250,
+        893,
+        311
+      ],
+      "text": "1,935,401,350"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        893,
+        250,
+        1148,
+        311
+      ],
+      "text": "1,914,760,497"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        311,
+        617,
+        367
+      ],
+      "text": "Diluted EPS - VND"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        617,
+        311,
+        893,
+        367
+      ],
+      "text": "1,465"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        893,
+        311,
+        1148,
+        367
+      ],
+      "text": "1,115"
+    }
+  ]
+}

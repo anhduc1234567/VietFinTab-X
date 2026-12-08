@@ -1,0 +1,319 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        334,
+        100
+      ],
+      "text": "Tên"
+    },
+    {
+      "position": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "bbox": [
+        334,
+        0,
+        681,
+        100
+      ],
+      "text": "Trụ sở"
+    },
+    {
+      "position": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "bbox": [
+        681,
+        0,
+        953,
+        100
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "bbox": [
+        953,
+        0,
+        1299,
+        50
+      ],
+      "text": "Lợi ích kinh tế"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        953,
+        50,
+        1120,
+        100
+      ],
+      "text": "31/12/2024"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1120,
+        50,
+        1299,
+        100
+      ],
+      "text": "1/1/2024"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        100,
+        334,
+        158
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        334,
+        100,
+        681,
+        158
+      ],
+      "text": "Các công ty con sở hữu gián tiếp thông qua Tổng Công ty Chăn nuôi Việt Nam - Công ty Cố phần"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        681,
+        100,
+        953,
+        158
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        953,
+        100,
+        1120,
+        158
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1120,
+        100,
+        1299,
+        158
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        158,
+        334,
+        304
+      ],
+      "text": "Công ty Cổ phần\nGiống Bò sữa Mộc\nChâu"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        334,
+        158,
+        681,
+        304
+      ],
+      "text": "Km194 Thị trấn Nông\ntrường Mộc Châu, Phiêng\nLuông, Huyện Mộc Châu,\nTỉnh Sơn La"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        681,
+        158,
+        953,
+        304
+      ],
+      "text": "Chế biến sữa và\ncác sản phẩm từ\nsữa"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        953,
+        158,
+        1120,
+        304
+      ],
+      "text": "49,73%"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1120,
+        158,
+        1299,
+        304
+      ],
+      "text": "49,73%"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        304,
+        334,
+        492
+      ],
+      "text": "Công ty TNHH Chăn\nnuôi Việt Nhật"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        334,
+        304,
+        681,
+        492
+      ],
+      "text": "519 Minh Khai, Phường\nVĩnh Tuy, Quận Hai Bà\nTrưng, Thành phố Hà Nội"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        681,
+        304,
+        953,
+        492
+      ],
+      "text": "Sản xuất, chăn\nnuôi, chế biến và\nkinh doanh các\nsản phẩm từ thịt\nbò"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        953,
+        304,
+        1120,
+        492
+      ],
+      "text": "35,16%"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1120,
+        304,
+        1299,
+        492
+      ],
+      "text": "35,16%"
+    }
+  ]
+}

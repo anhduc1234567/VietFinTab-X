@@ -1,0 +1,949 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        87,
+        110
+      ],
+      "text": "TT"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        0,
+        427,
+        110
+      ],
+      "text": "Tên công ty"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        0,
+        689,
+        110
+      ],
+      "text": "Tên viết tắt"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        0,
+        849,
+        110
+      ],
+      "text": "Tỷ lệ biểu\nquyết (%)\n(*)"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        0,
+        1010,
+        110
+      ],
+      "text": "Tỷ lệ lợi ích\n(%)"
+    },
+    {
+      "position": [
+        0,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        0,
+        1518,
+        110
+      ],
+      "text": "Trụ sở chính"
+    },
+    {
+      "position": [
+        0,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        0,
+        1894,
+        110
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        110,
+        87,
+        256
+      ],
+      "text": "8"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        110,
+        427,
+        256
+      ],
+      "text": "Công ty Cổ phần Đô thị\nĐại học Quốc tế Berjaya\nViệt Nam"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        110,
+        689,
+        256
+      ],
+      "text": "Công ty ĐTĐH\nBerjaya"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        110,
+        849,
+        256
+      ],
+      "text": "97,90"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        110,
+        1010,
+        256
+      ],
+      "text": "45,12"
+    },
+    {
+      "position": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        110,
+        1518,
+        256
+      ],
+      "text": "Tàng 20A, Tòa nhà Vincom Center\nĐồng Khởi, số 72, Đường Lê Thánh\nTôn, Phường Bến Nghé, Quận 1\nThành phố Hồ Chí Minh, Việt Nam"
+    },
+    {
+      "position": [
+        1,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        110,
+        1894,
+        256
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        256,
+        87,
+        399
+      ],
+      "text": "9"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        256,
+        427,
+        399
+      ],
+      "text": "Công ty TNHH Trung\ntâm Tài chính Việt Nam\nBerjaya"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        256,
+        689,
+        399
+      ],
+      "text": "Công ty TTC\nBerjaya"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        256,
+        849,
+        399
+      ],
+      "text": "67,50"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        256,
+        1010,
+        399
+      ],
+      "text": "31,11"
+    },
+    {
+      "position": [
+        2,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        256,
+        1518,
+        399
+      ],
+      "text": "Tầng 20A, Tòa nhà Vincom Center\nĐồng Khởi, Số 72, Đường Lê Thánh\nTôn, Phường Bến Nghé, Quận 1,\nThành phố Hồ Chí Minh, Việt Nam"
+    },
+    {
+      "position": [
+        2,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        256,
+        1894,
+        399
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        399,
+        87,
+        553
+      ],
+      "text": "10"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        399,
+        427,
+        553
+      ],
+      "text": "Công ty TNHH Thương\nmại Đầu tư và Phát triển\nThiên Niên Kỷ"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        399,
+        689,
+        553
+      ],
+      "text": "Công ty Thiên\nNiên Kỷ"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        399,
+        849,
+        553
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        399,
+        1010,
+        553
+      ],
+      "text": "69,34"
+    },
+    {
+      "position": [
+        3,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        399,
+        1518,
+        553
+      ],
+      "text": "Tầng 20A, Tòa nhà Vincom Center\nĐồng Khởi, Số 72, Đường Lê Thánh\nTôn, Phường Bến Nghé, Quận 1,\nThành phố Hồ Chí Minh, Việt Nam"
+    },
+    {
+      "position": [
+        3,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        399,
+        1894,
+        553
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        553,
+        87,
+        700
+      ],
+      "text": "11"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        553,
+        427,
+        700
+      ],
+      "text": "Công ty Cổ phần Đầu tư\nXây dựng Thái Sơn"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        553,
+        689,
+        700
+      ],
+      "text": "Công ty Thái Sơn"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        553,
+        849,
+        700
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        553,
+        1010,
+        700
+      ],
+      "text": "46,09"
+    },
+    {
+      "position": [
+        4,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        553,
+        1518,
+        700
+      ],
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị\nVinhomes Riverside, Phường Việt\nHưng, Quận Long Biên, Thành phố Hà\nNội, Việt Nam"
+    },
+    {
+      "position": [
+        4,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        553,
+        1894,
+        700
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        700,
+        87,
+        842
+      ],
+      "text": "12"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        700,
+        427,
+        842
+      ],
+      "text": "Cộng ty Cổ phần Phát\ntriển GS Củ Chi"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        700,
+        689,
+        842
+      ],
+      "text": "Công ty GS Củ Chi"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        700,
+        849,
+        842
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        700,
+        1010,
+        842
+      ],
+      "text": "69,34"
+    },
+    {
+      "position": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        700,
+        1518,
+        842
+      ],
+      "text": "Tầng 20A, Tòa nhà Vincom Center\nĐồng Khởi, số 72, Đường Lê Thánh\nTôn, Phường Bến Nghé, Quận 1,\nThành phố hồ chí minh, việt nam"
+    },
+    {
+      "position": [
+        5,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        700,
+        1894,
+        842
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        842,
+        87,
+        952
+      ],
+      "text": "13"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        842,
+        427,
+        952
+      ],
+      "text": "Công ty Cổ phần Phát\ntriển Thành phố Xanh"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        842,
+        689,
+        952
+      ],
+      "text": "Công ty Thành phố\nXanh"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        842,
+        849,
+        952
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        842,
+        1010,
+        952
+      ],
+      "text": "46,48"
+    },
+    {
+      "position": [
+        6,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        842,
+        1518,
+        952
+      ],
+      "text": "Số 72, Đường Lê Thánh Tôn, Phường\nBến Nghé, Quận 1, Thành phố Hồ Chí\nMinh, Việt Nam"
+    },
+    {
+      "position": [
+        6,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        842,
+        1894,
+        952
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        952,
+        87,
+        1103
+      ],
+      "text": "14"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        952,
+        427,
+        1103
+      ],
+      "text": "Công ty Cổ phần Delta"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        952,
+        689,
+        1103
+      ],
+      "text": "Công ty Delta"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        952,
+        849,
+        1103
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        952,
+        1010,
+        1103
+      ],
+      "text": "69,31"
+    },
+    {
+      "position": [
+        7,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        952,
+        1518,
+        1103
+      ],
+      "text": "Số 110, Đường Đặng Công Bỉnh, Ấp 6,\nXã Xuân Thới Thượng, Huyện Hóc\nMôn, Thành phố hồ chí minh, việt\nNam"
+    },
+    {
+      "position": [
+        7,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        952,
+        1894,
+        1103
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1103,
+        87,
+        1248
+      ],
+      "text": "15"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        87,
+        1103,
+        427,
+        1248
+      ],
+      "text": "Công ty Cổ phần Đầu tư\nKhu Công nghiệp\nVinhomes"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        427,
+        1103,
+        689,
+        1248
+      ],
+      "text": "Công ty KCN\nVinhomes"
+    },
+    {
+      "position": [
+        8,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        689,
+        1103,
+        849,
+        1248
+      ],
+      "text": "100,00"
+    },
+    {
+      "position": [
+        8,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        849,
+        1103,
+        1010,
+        1248
+      ],
+      "text": "68,87"
+    },
+    {
+      "position": [
+        8,
+        5,
+        1,
+        1
+      ],
+      "bbox": [
+        1010,
+        1103,
+        1518,
+        1248
+      ],
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị\nVinhomes Riverside, Phường Việt\nHưng, Quận Long Biên, Thành phố Hà\nNội, Việt Nam"
+    },
+    {
+      "position": [
+        8,
+        6,
+        1,
+        1
+      ],
+      "bbox": [
+        1518,
+        1103,
+        1894,
+        1248
+      ],
+      "text": "Đầu tư, xây dựng và kinh\ndoanh bất động sản"
+    }
+  ]
+}

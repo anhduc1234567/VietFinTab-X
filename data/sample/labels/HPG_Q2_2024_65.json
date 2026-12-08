@@ -1,0 +1,1144 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        79,
+        134
+      ],
+      "text": "STT"
+    },
+    {
+      "position": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "bbox": [
+        79,
+        0,
+        670,
+        134
+      ],
+      "text": "Công ty con"
+    },
+    {
+      "position": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "bbox": [
+        670,
+        0,
+        1722,
+        134
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "bbox": [
+        1722,
+        0,
+        2062,
+        83
+      ],
+      "text": "Tỷ lệ lợi ích và quyền\nbiểu quyết của Tập đoàn"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        83,
+        1896,
+        134
+      ],
+      "text": "30/6/2024"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        83,
+        2062,
+        134
+      ],
+      "text": "1/1/2024"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        134,
+        79,
+        222
+      ],
+      "text": "18"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        134,
+        670,
+        222
+      ],
+      "text": "Công ty TNHH Thức ăn Chăn nuôi Hòa Phát\nHưng Yên"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        134,
+        1722,
+        222
+      ],
+      "text": "Sản xuất, buôn bán thức ăn và nguyên liệu làm thức ăn gia sức, gia cầm và thủy sản."
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        134,
+        1896,
+        222
+      ],
+      "text": "99,999%"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        134,
+        2062,
+        222
+      ],
+      "text": "99,999%"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        222,
+        79,
+        255
+      ],
+      "text": "19"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        222,
+        670,
+        255
+      ],
+      "text": "Công ty TNHH Gia cầm Hòa Phát"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        222,
+        1722,
+        255
+      ],
+      "text": "Chăn nuôi gia cầm"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        222,
+        1896,
+        255
+      ],
+      "text": "99,999%"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        222,
+        2062,
+        255
+      ],
+      "text": "99,999%"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        255,
+        79,
+        361
+      ],
+      "text": "20"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        255,
+        670,
+        361
+      ],
+      "text": "Công ty CP Xây dựng và Phát triển\nĐô thị Hòa Phát"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        255,
+        1722,
+        361
+      ],
+      "text": "Xây dựng dân dụng; xây dựng công nghiệp, kinh doanh bất động sản thuộc quyền\nsở hữu hoặc đi thuê, cho thuê nhà, văn phòng; đầu tư và xây đồng bộ hạ tầng kỹ\nthuật."
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        255,
+        1896,
+        361
+      ],
+      "text": "99,936%"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        255,
+        2062,
+        361
+      ],
+      "text": "99,936%"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        361,
+        79,
+        433
+      ],
+      "text": "21"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        361,
+        670,
+        433
+      ],
+      "text": "Công ty CP Phát triển Bất động sản\nHòa Phát Sài Gòn"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        361,
+        1722,
+        433
+      ],
+      "text": "Kinh doanh bất động sản, quyền sử dụng đất thuộc chủ sở hữu, chủ sử dụng hoặc\nđi thuê."
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        361,
+        1896,
+        433
+      ],
+      "text": "99,867%"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        361,
+        2062,
+        433
+      ],
+      "text": "99,867%"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        433,
+        79,
+        501
+      ],
+      "text": "22"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        433,
+        670,
+        501
+      ],
+      "text": "Công ty CP Phát triển Bất động sản\nHòa Phát Hà Nội"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        433,
+        1722,
+        501
+      ],
+      "text": "Kinh doanh bất động sản, quyền sử dụng đất thuộc chủ sở hữu, chủ sử dụng hoặc\nđi thuê."
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        433,
+        1896,
+        501
+      ],
+      "text": "99,930%"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        433,
+        2062,
+        501
+      ],
+      "text": "99,930%"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        501,
+        79,
+        570
+      ],
+      "text": "23"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        501,
+        670,
+        570
+      ],
+      "text": "Công ty TNHH Đầu tư phát triển\nThành phố mới"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        501,
+        1722,
+        570
+      ],
+      "text": "Kinh doanh bất động sản, quyền sử dụng đất thuộc chủ sở hữu, chủ sử dụng hoặc\nđi thuê."
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        501,
+        1896,
+        570
+      ],
+      "text": "99,967%"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        501,
+        2062,
+        570
+      ],
+      "text": "99,967%"
+    },
+    {
+      "position": [
+        8,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        570,
+        79,
+        645
+      ],
+      "text": "24"
+    },
+    {
+      "position": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        570,
+        670,
+        645
+      ],
+      "text": "Công ty CP phát triển đô thị Hòa Phát Yên\nMỹ"
+    },
+    {
+      "position": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        570,
+        1722,
+        645
+      ],
+      "text": "Kinh doanh bất động sản, quyền sử dụng đất thuộc chủ sở hữu, chủ sử dụng hoặc\nđi thuê, kinh doanh bất động sản"
+    },
+    {
+      "position": [
+        8,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        570,
+        1896,
+        645
+      ],
+      "text": "99,836%"
+    },
+    {
+      "position": [
+        8,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        570,
+        2062,
+        645
+      ],
+      "text": "99,836%"
+    },
+    {
+      "position": [
+        9,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        645,
+        79,
+        714
+      ],
+      "text": "25"
+    },
+    {
+      "position": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        645,
+        670,
+        714
+      ],
+      "text": "Công ty CP phát triển hạ tầng\nkhu công nghiệp Đồng Phúc"
+    },
+    {
+      "position": [
+        9,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        645,
+        1722,
+        714
+      ],
+      "text": "Kinh doanh bất động sản, quyền sử dụng đất thuộc chủ sở hữu, chủ sử dụng hoặc\nđi thuê."
+    },
+    {
+      "position": [
+        9,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        645,
+        1896,
+        714
+      ],
+      "text": "99,067%"
+    },
+    {
+      "position": [
+        9,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        645,
+        2062,
+        714
+      ],
+      "text": "99,836%"
+    },
+    {
+      "position": [
+        10,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        714,
+        79,
+        785
+      ],
+      "text": "26"
+    },
+    {
+      "position": [
+        10,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        714,
+        670,
+        785
+      ],
+      "text": "Công ty CP Điện máy Gia dụng Hòa Phát\nHà Nam"
+    },
+    {
+      "position": [
+        10,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        714,
+        1722,
+        785
+      ],
+      "text": "Đầu tư, sản xuất, kinh doanh các sản phẩm điện máy, gia dụng."
+    },
+    {
+      "position": [
+        10,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        714,
+        1896,
+        785
+      ],
+      "text": "99,800%"
+    },
+    {
+      "position": [
+        10,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        714,
+        2062,
+        785
+      ],
+      "text": "99,800%"
+    },
+    {
+      "position": [
+        11,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        785,
+        79,
+        821
+      ],
+      "text": "27"
+    },
+    {
+      "position": [
+        11,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        785,
+        670,
+        821
+      ],
+      "text": "Công ty CP Điện lạnh Hòa Phát Phú Mỹ"
+    },
+    {
+      "position": [
+        11,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        785,
+        1722,
+        821
+      ],
+      "text": "Sản xuất tủ đông, tủ ."
+    },
+    {
+      "position": [
+        11,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        785,
+        1896,
+        821
+      ],
+      "text": "99,800%"
+    },
+    {
+      "position": [
+        11,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        785,
+        2062,
+        821
+      ],
+      "text": "99,800%"
+    },
+    {
+      "position": [
+        12,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        821,
+        79,
+        890
+      ],
+      "text": "28"
+    },
+    {
+      "position": [
+        12,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        821,
+        670,
+        890
+      ],
+      "text": "Công ty TNHH MTV Bình Vàng"
+    },
+    {
+      "position": [
+        12,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        821,
+        1722,
+        890
+      ],
+      "text": "Khai thác quặng sắt, khai thác kim loại khác không chứa sắt, sản xuất kim loại màu\nvà kim loại quý, khai thác quặng kim loại quý hiếm."
+    },
+    {
+      "position": [
+        12,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        821,
+        1896,
+        890
+      ],
+      "text": "99,959%"
+    },
+    {
+      "position": [
+        12,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        821,
+        2062,
+        890
+      ],
+      "text": "99,959%"
+    },
+    {
+      "position": [
+        13,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        890,
+        79,
+        959
+      ],
+      "text": "29"
+    },
+    {
+      "position": [
+        13,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        890,
+        670,
+        959
+      ],
+      "text": "Công ty CP Khoáng sản Hòa Phát Mitraco"
+    },
+    {
+      "position": [
+        13,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        890,
+        1722,
+        959
+      ],
+      "text": "Khai thác và sản xuất quặng sắt, bô xít và các kim loại quý hiếm; bán buôn kim loại\nvà quặng kim loại."
+    },
+    {
+      "position": [
+        13,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        890,
+        1896,
+        959
+      ],
+      "text": "98,379%"
+    },
+    {
+      "position": [
+        13,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        890,
+        2062,
+        959
+      ],
+      "text": "98,379%"
+    },
+    {
+      "position": [
+        14,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        959,
+        79,
+        1065
+      ],
+      "text": "30"
+    },
+    {
+      "position": [
+        14,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        959,
+        670,
+        1065
+      ],
+      "text": "Công ty CP Năng lượng Hòa Phát"
+    },
+    {
+      "position": [
+        14,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        959,
+        1722,
+        1065
+      ],
+      "text": "Sản xuất và bán buôn than cốc, khai thác và thu gom than cứng; sản xuất sản phẩm\nđầu mỏ tính chế; bán buôn kim loại và quặng kim loại; và buôn bán than luyện cốc\nvà than các loại."
+    },
+    {
+      "position": [
+        14,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        959,
+        1896,
+        1065
+      ],
+      "text": "99,887%"
+    },
+    {
+      "position": [
+        14,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        959,
+        2062,
+        1065
+      ],
+      "text": "99,887%"
+    },
+    {
+      "position": [
+        15,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        1065,
+        79,
+        1145
+      ],
+      "text": "31"
+    },
+    {
+      "position": [
+        15,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        79,
+        1065,
+        670,
+        1145
+      ],
+      "text": "Công ty CP Hợp kim sắt hòa Phát\nDung Quất"
+    },
+    {
+      "position": [
+        15,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        670,
+        1065,
+        1722,
+        1145
+      ],
+      "text": "Sản xuất sắt, thép, gang"
+    },
+    {
+      "position": [
+        15,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1722,
+        1065,
+        1896,
+        1145
+      ],
+      "text": "99,988%"
+    },
+    {
+      "position": [
+        15,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1896,
+        1065,
+        2062,
+        1145
+      ],
+      "text": "99,988%"
+    }
+  ]
+}

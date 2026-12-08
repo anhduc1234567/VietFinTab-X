@@ -1,0 +1,604 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        65,
+        99
+      ],
+      "text": "STT"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        0,
+        364,
+        99
+      ],
+      "text": "Tên công ty"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        0,
+        735,
+        99
+      ],
+      "text": "Giấy phép hoạt động/ Giấy\nphép kinh doanh lần đầu"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        0,
+        994,
+        99
+      ],
+      "text": "Lĩnh vực\nhoạt động"
+    },
+    {
+      "position": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        0,
+        1178,
+        99
+      ],
+      "text": "Tỷ lệ % sở\nnhữu của\nNgân hàng"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        99,
+        65,
+        235
+      ],
+      "text": "1"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        99,
+        364,
+        235
+      ],
+      "text": "Công ty TNHH Quản lý\nNợ và Khai thác tài sản\nNgân hàng TMCP\nQuân đội (\"MB AMC\")"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        99,
+        735,
+        235
+      ],
+      "text": "0105281799 ngày 11 tháng 9\nnăm 2002 do Sở kế hoạch\nVà Đầu tư Hà Nội cấp lần\nđầu"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        99,
+        994,
+        235
+      ],
+      "text": "Quản lý nợ và khai\nthác tài sản"
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        99,
+        1178,
+        235
+      ],
+      "text": "100,00%"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        235,
+        65,
+        371
+      ],
+      "text": "2"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        235,
+        364,
+        371
+      ],
+      "text": "Công ty Cổ phần\nChứng khoán MB\n(\"MBS\")"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        235,
+        735,
+        371
+      ],
+      "text": "116/GP-UBCK ngày 9 tháng\n12 năm 2013 do Ủy ban\nChứng khoán Nhà nước cấp\nlần đầu"
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        235,
+        994,
+        371
+      ],
+      "text": "Môi giới, đầu tư và\nkinh doanh chứng\nkhoán"
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        235,
+        1178,
+        371
+      ],
+      "text": "79,73%"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        371,
+        65,
+        507
+      ],
+      "text": "3"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        371,
+        364,
+        507
+      ],
+      "text": "Công ty cổ phần Quản\ný Quỹ Đầu tư MB (\"MB\nCapital\")"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        371,
+        735,
+        507
+      ],
+      "text": "21/UBCK-GPĐCQLQ ngày\n15 tháng 11 năm 2007 do ủy\nBan Chứng khoán Nhà nước\ncấp"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        371,
+        994,
+        507
+      ],
+      "text": "Quản lý quỹ đầu tư"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        371,
+        1178,
+        507
+      ],
+      "text": "90,77%"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        507,
+        65,
+        629
+      ],
+      "text": "4"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        507,
+        364,
+        629
+      ],
+      "text": "Công ty Tài chính\nBTNHHMB Shinsei\n(\"MCredit\")"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        507,
+        735,
+        629
+      ],
+      "text": "27/GP-NHNN ngày 4 tháng 2\nNăm 2016 do Ngân hàng\nNhà nước việt nam cấp lần"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        507,
+        994,
+        629
+      ],
+      "text": "Tài chính tiêu dùng"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        507,
+        1178,
+        629
+      ],
+      "text": "50,00%"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        629,
+        65,
+        810
+      ],
+      "text": "5"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        629,
+        364,
+        810
+      ],
+      "text": "Công ty TNHH bảo hiểm\nnhân thọ MB Ageas\n(\"MBAL\")"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        629,
+        735,
+        810
+      ],
+      "text": "đầu\n74/GP/KDBH ngày 21 tháng\n7 năm 2016 do Bộ Tài Chính\ncấp lần đầu"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        629,
+        994,
+        810
+      ],
+      "text": "Bảo hiểm nhân\nthọ, bảo hiểm liên\nkết chung, bảo\nphiểm sức khỏe và\nđầu tư tài chính"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        629,
+        1178,
+        810
+      ],
+      "text": "61,00%"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        810,
+        65,
+        917
+      ],
+      "text": "6"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        810,
+        364,
+        917
+      ],
+      "text": "Tổng công ty Cổ phần\nBảo hiểm Quân đội\n(\"MIC\")"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        810,
+        735,
+        917
+      ],
+      "text": "143/GP/KDBH ngày 8 tháng\n10 năm 2007 do Bộ Tài\nChính cấp lần đầu"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        810,
+        994,
+        917
+      ],
+      "text": "Bảo hiểm phi nhân\nthọ"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        810,
+        1178,
+        917
+      ],
+      "text": "68,37%"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        917,
+        65,
+        1065
+      ],
+      "text": "7"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        65,
+        917,
+        364,
+        1065
+      ],
+      "text": "Ngân hàng Đại chúng\nTNHH MB Campuchia\n(MBCambodia)"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        364,
+        917,
+        735,
+        1065
+      ],
+      "text": "MOC-00021616 do Bộ\nthương mại Vương quốc\nCampuchia cấp ngày 02\ntháng 01 năm 2023"
+    },
+    {
+      "position": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        735,
+        917,
+        994,
+        1065
+      ],
+      "text": "Ngân hàng\nThương mại"
+    },
+    {
+      "position": [
+        7,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        994,
+        917,
+        1178,
+        1065
+      ],
+      "text": "100,00%"
+    }
+  ]
+}

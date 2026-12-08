@@ -1,0 +1,469 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        311,
+        96
+      ],
+      "text": "Tên"
+    },
+    {
+      "position": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "bbox": [
+        311,
+        0,
+        787,
+        96
+      ],
+      "text": "Trụ sở"
+    },
+    {
+      "position": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "bbox": [
+        787,
+        0,
+        1007,
+        96
+      ],
+      "text": "Hoạt động chính"
+    },
+    {
+      "position": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "bbox": [
+        1007,
+        0,
+        1278,
+        50
+      ],
+      "text": "Lợi ích kinh tế"
+    },
+    {
+      "position": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1007,
+        50,
+        1142,
+        96
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1142,
+        50,
+        1278,
+        96
+      ],
+      "text": "30/9/2023 1/1/2023"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        96,
+        311,
+        153
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        311,
+        96,
+        787,
+        153
+      ],
+      "text": "Các công ty liên doanh, liên kết sở hữu trực tiếp"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        96,
+        1007,
+        153
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1007,
+        96,
+        1142,
+        153
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        2,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1142,
+        96,
+        1278,
+        153
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        153,
+        311,
+        245
+      ],
+      "text": "Miraka Holdings\nLimited (*)"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        311,
+        153,
+        787,
+        245
+      ],
+      "text": "108 Tuwharetoa, Taupo, New\nZealand"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        153,
+        1007,
+        245
+      ],
+      "text": "Sản xuất sữa"
+    },
+    {
+      "position": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1007,
+        153,
+        1142,
+        245
+      ],
+      "text": "13,55%"
+    },
+    {
+      "position": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1142,
+        153,
+        1278,
+        245
+      ],
+      "text": "16,96%"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        245,
+        311,
+        403
+      ],
+      "text": "Công ty cổ phần\nAPIS"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        311,
+        245,
+        787,
+        403
+      ],
+      "text": "Số 18A, VSIP II-A, đường 27, Khu\ncông nghiệp Việt Nam - Singapore\nII-A, Phường Vĩnh Tân, Huyện\nTân Uyên, Tỉnh Bình Dương"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        245,
+        1007,
+        403
+      ],
+      "text": "kinh doanh\nnguyên liệu\nthực phẩm"
+    },
+    {
+      "position": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1007,
+        245,
+        1142,
+        403
+      ],
+      "text": "20,00%"
+    },
+    {
+      "position": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1142,
+        245,
+        1278,
+        403
+      ],
+      "text": "20,00%"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        403,
+        311,
+        556
+      ],
+      "text": "Công ty Cổ phần Chế\nbiến Dừa Á Châu"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        311,
+        403,
+        787,
+        556
+      ],
+      "text": "Khu công nghiệp Giao Long, Giai\nĐoạn II, Xã An Phước, Huyện\nXã Châu Thành, Tỉnh Bên Tre, Việt\nNam"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        403,
+        1007,
+        556
+      ],
+      "text": "Sản xuất và kinh\ndoanh các mặt\nhàng từ dừa"
+    },
+    {
+      "position": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1007,
+        403,
+        1142,
+        556
+      ],
+      "text": "24,96%"
+    },
+    {
+      "position": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1142,
+        403,
+        1278,
+        556
+      ],
+      "text": "24,96%"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        556,
+        311,
+        745
+      ],
+      "text": "Del Monte -\nVinamilk Dairy Inc.,\nPhilippines"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        311,
+        556,
+        787,
+        745
+      ],
+      "text": "Tòa nhà JY Campos Centre, Đại lộ\n9, Góc phố 30, Thành phố\nBonifacio Global, Thành phố\nTaguig, Nước Cộng Hòa\nPhilippines"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        787,
+        556,
+        1007,
+        745
+      ],
+      "text": "Nhập khẩu và\nkinh doanh sữa\nvà các sản phẩm\ntừ sữa"
+    },
+    {
+      "position": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "bbox": [
+        1007,
+        556,
+        1142,
+        745
+      ],
+      "text": "50,00%"
+    },
+    {
+      "position": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "bbox": [
+        1142,
+        556,
+        1278,
+        745
+      ],
+      "text": "50,00%"
+    }
+  ]
+}

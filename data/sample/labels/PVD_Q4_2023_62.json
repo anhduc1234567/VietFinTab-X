@@ -1,0 +1,274 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        798,
+        54
+      ],
+      "text": "10. Chi phí thuế thu nhập doanh nghiệp hoãn lại"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        798,
+        0,
+        1032,
+        54
+      ],
+      "text": "Quý 4/2023"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1032,
+        0,
+        1279,
+        54
+      ],
+      "text": "Quý 4/2022"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        54,
+        798,
+        109
+      ],
+      "text": "- Chi phí thuế thu nhập doanh nghiệp hoãn lại phát sinh\ntừ các khoản chênh lệch tạm thời phải chịu thuế;"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        798,
+        54,
+        1032,
+        109
+      ],
+      "text": "(792,096)"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1032,
+        54,
+        1279,
+        109
+      ],
+      "text": "(967,526)"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        109,
+        798,
+        164
+      ],
+      "text": "- Chi phí thuê thu nhập doanh nghiệp hoãn lại phát sinh từ việc hoàn nhập tài\nsản thuế thu nhập hoãn lại;"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        798,
+        109,
+        1032,
+        164
+      ],
+      "text": "29,666"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1032,
+        109,
+        1279,
+        164
+      ],
+      "text": "29,507"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        164,
+        798,
+        220
+      ],
+      "text": "- Thu nhập thuê thu nhập doanh nghiệp hoãn lại phát sinh\ntừ các khoản chênh lệch tạm thời được khấu trừ;"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        798,
+        164,
+        1032,
+        220
+      ],
+      "text": "(13,635)"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1032,
+        164,
+        1279,
+        220
+      ],
+      "text": "(54,237)"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        220,
+        798,
+        271
+      ],
+      "text": "- Thu nhập thuế thu nhập doanh nghiệp hoãn lại phát sinh\ntừ việc hoàn nhập thuế thu nhập hoãn lại phải trả:"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        798,
+        220,
+        1032,
+        271
+      ],
+      "text": "2,616"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1032,
+        220,
+        1279,
+        271
+      ],
+      "text": "(4,287)"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        271,
+        798,
+        324
+      ],
+      "text": "Cộng"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        798,
+        271,
+        1032,
+        324
+      ],
+      "text": "(773,449)"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        1032,
+        271,
+        1279,
+        324
+      ],
+      "text": "(996,543)"
+    }
+  ]
+}

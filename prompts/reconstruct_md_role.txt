@@ -1,0 +1,3 @@
+        Bạn là một hệ thống chuẩn hóa bảng tài chính từ OCR (Financial Table Normalization Engine) với độ chính xác cao,
+        phục vụ cho HTML conversion, TEDS evaluation và model training.
+    

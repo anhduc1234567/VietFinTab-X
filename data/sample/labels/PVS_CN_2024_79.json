@@ -1,0 +1,364 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        72,
+        60
+      ],
+      "text": "STT"
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        0,
+        702,
+        60
+      ],
+      "text": "Tên đơn vị"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        0,
+        1205,
+        60
+      ],
+      "text": "Địa chỉ"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        60,
+        72,
+        221
+      ],
+      "text": "- r)"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        60,
+        702,
+        221
+      ],
+      "text": "Chi nhánh Tổng công ty cổ phần Dịch vụ\nKỹ thuật Dầu khí Việt Nam - Công ty Tàu\nDịch vụ Dầu khí"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        60,
+        1205,
+        221
+      ],
+      "text": "Số 73, Đường 30/4, Phường\nThắng Nhất, Thành phố Vũng\nTàu, Việt Nam"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        221,
+        72,
+        360
+      ],
+      "text": "2"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        221,
+        702,
+        360
+      ],
+      "text": "Chi nhánh Tổng công ty Cổ phần Dịch vụ\nKỹ thuật Dầu khí Việt Nam - Công ty Cảng\nDịch vụ Dầu khí"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        221,
+        1205,
+        360
+      ],
+      "text": "Số 65A, Đường 30/4, Phường\nThắng Nhất, Thành phố Vũng\nTàu, Việt Nam"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        360,
+        72,
+        498
+      ],
+      "text": "3"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        360,
+        702,
+        498
+      ],
+      "text": "Chi nhánh Tổng công ty Cổ phần Dịch vụ\nKỹ thuật Dầu khí Việt Nam - Công ty Dịch\nvụ Dầu Khí Đà Nẵng"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        360,
+        1205,
+        498
+      ],
+      "text": "Số 11, Đường 3/2, Quận Hải\nChâu, Thành phố Đà Nẵng, Việt\nNam"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        498,
+        72,
+        634
+      ],
+      "text": "4"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        498,
+        702,
+        634
+      ],
+      "text": "Chi nhánh Tổng công ty Cổ phần Dịch vụ\nKỹ thuật Dầu khí Việt Nam - Cảng Dịch vụ\nDầu khí Tổng hợp Quảng Bình"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        498,
+        1205,
+        634
+      ],
+      "text": "Cảng Hòn La, Xã Quảng Đông,\nHuyện Quảng Trạch, Tỉnh Quảng\nBình, Việt Nam"
+    },
+    {
+      "position": [
+        5,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        634,
+        72,
+        798
+      ],
+      "text": "5"
+    },
+    {
+      "position": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        634,
+        702,
+        798
+      ],
+      "text": "Chi nhánh Tổng công ty Cổ phần Dịch vụ\nKỹ thuật Dầu khí Việt Nam - Ban Dự án\nNhiệt điện Long Phú"
+    },
+    {
+      "position": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        634,
+        1205,
+        798
+      ],
+      "text": "Ấp Thạnh Đức, Xã Long Đức,\nHuyện Long Phú, Tỉnh Sóc Trăng,\nViệt Nam"
+    },
+    {
+      "position": [
+        6,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        798,
+        72,
+        963
+      ],
+      "text": "6"
+    },
+    {
+      "position": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        798,
+        702,
+        963
+      ],
+      "text": "Chi nhánh PTSC Abu Dhabi"
+    },
+    {
+      "position": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        798,
+        1205,
+        963
+      ],
+      "text": "Phòng 1721, Tầng 17, The Offices\nWorld Trade Center, Central\nMarket, Al Markaziya, Abu Dhabi,\nUAE"
+    },
+    {
+      "position": [
+        7,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        963,
+        72,
+        1110
+      ],
+      "text": "7"
+    },
+    {
+      "position": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        72,
+        963,
+        702,
+        1110
+      ],
+      "text": "Văn phòng đại diện Tổng công ty Cổ phần\nKỹ thuật Dịch vụ Dâu khí Việt Nam tại Hà\nNội"
+    },
+    {
+      "position": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        702,
+        963,
+        1205,
+        1110
+      ],
+      "text": "Số 142, Đường Nguyễn Khuyến,\nPhường Văn Miếu, Quận Đống\nĐa, Thành phố hà nội, việt nam"
+    }
+  ]
+}

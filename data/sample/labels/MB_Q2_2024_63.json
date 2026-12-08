@@ -1,0 +1,229 @@
+{
+  "cells": [
+    {
+      "position": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        0,
+        630,
+        141
+      ],
+      "text": ""
+    },
+    {
+      "position": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        630,
+        0,
+        892,
+        141
+      ],
+      "text": "Cho kỳ sáu tháng\nkết thúc ngày 30\ntháng 6 năm 2024\ntriệu đồng"
+    },
+    {
+      "position": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        892,
+        0,
+        1136,
+        141
+      ],
+      "text": "Cho kỳ sáu tháng\nkết thúc ngày 30\n2 tháng 6 năm 2023\ntriệu đồng"
+    },
+    {
+      "position": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        141,
+        630,
+        201
+      ],
+      "text": "Thu nhập từ mua bán chứng khoán kinh doanh"
+    },
+    {
+      "position": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        630,
+        141,
+        892,
+        201
+      ],
+      "text": "1.800.695"
+    },
+    {
+      "position": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        892,
+        141,
+        1136,
+        201
+      ],
+      "text": "163.180"
+    },
+    {
+      "position": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        201,
+        630,
+        235
+      ],
+      "text": "Chi phí về mua bán chứng khoán kinh doanh"
+    },
+    {
+      "position": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        630,
+        201,
+        892,
+        235
+      ],
+      "text": "(389.405)"
+    },
+    {
+      "position": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        892,
+        201,
+        1136,
+        235
+      ],
+      "text": "(5.503)"
+    },
+    {
+      "position": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        235,
+        630,
+        299
+      ],
+      "text": "Hoàn nhập dự phòng rủi ro chứng khoán kinh\ndoanh"
+    },
+    {
+      "position": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        630,
+        235,
+        892,
+        299
+      ],
+      "text": "527"
+    },
+    {
+      "position": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        892,
+        235,
+        1136,
+        299
+      ],
+      "text": "1.845"
+    },
+    {
+      "position": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "bbox": [
+        0,
+        299,
+        630,
+        385
+      ],
+      "text": "Lãi thuần từ mua bán chứng khoán\nkinh doanh"
+    },
+    {
+      "position": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "bbox": [
+        630,
+        299,
+        892,
+        385
+      ],
+      "text": "1.411.817"
+    },
+    {
+      "position": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "bbox": [
+        892,
+        299,
+        1136,
+        385
+      ],
+      "text": "159.522"
+    }
+  ]
+}
